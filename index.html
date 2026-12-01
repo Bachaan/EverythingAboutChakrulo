@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ჩაკრულო — ქართული პოლიფონიის შედევრი</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🎵 ჩაკ<span>რულო</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">მთავარი</a></li>
+                <li><a href="#facts">ისტორია & ფაქტები</a></li>
+                <li><a href="#voyager">Voyager/მგზავრი</a></li>
+                <li><a href="#lyrics">ტექსტი</a></li>
+                <li><a href="#video">ვიდეოკლიპი</a></li>
+                <li><a href="#quiz">Quiz/ვიქტორინა</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>ხმა, რომელიც კოსმოსს მისწვდა</h1>
+        <p>ქართული ხალხური პოლიფონიის უკვდავი შედევრი კახეთიდან — სიმღერა თავისუფლებაზე, გამბედაობასა და სამშობლოს სიყვარულზე.</p>
+        
+        <div class="audio-box" id="audioBox">
+            <button class="play-btn" id="playPauseBtn">
+                <span id="btnIcon">▶️</span>
+                <span id="btnText">ჩაკრულოს მოსმენა</span>
+            </button>
+            <div class="equalizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+
+        <audio id="chakruloAudio" loop>
+            <source src="chakrulo.mp3" type="audio/mpeg">
+            თქვენს ბრაუზერს არ აქვს აუდიოს მხარდაჭერა.
+        </audio>
+    </section>
+
+    <section id="facts">
+        <h2 class="section-title">საინტერესო ფაქტები და ისტორია</h2>
+        <div class="cards-container">
+            <div class="card">
+                <img src="https://ychef.files.bbci.co.uk/1280x720/p05cpd0y.jpg" alt="ვოიაჯერი კოსმოსში">
+                <div class="card-content">
+                    <span class="card-tag">🚀 1977 წელი</span>
+                    <h3>ოქროს ფირფიტა კოსმოსში</h3>
+                    <p>NASA-მ „ჩაკრულო“ 27 მუსიკალურ შედევრს შორის შეარჩია და ხომალდ „ვოიაჯერ 2“-ით კოსმოსში გაგზავნა, როგორც კაცობრიობის კულტურის სიმბოლო.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/6d/be/91/kakheti-is-located-in.jpg?w=700&h=-1&s=1" alt="კახეთი და საქართველო">
+                <div class="card-content">
+                    <span class="card-tag">🍇 კახური ფოლკლორი</span>
+                    <h3>წარმოშობა და შინაარსი</h3>
+                    <p>„ჩაკრულო“ კახური საგმირო-სუფრული სიმღერაა. მისი ტექსტი ბატონყმობის წინააღმდეგ ამბოხსა და თავისუფლებისთვის ბრძოლას ეძღვნება.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.georgia.to/img/thumbnails/Yo3ekgerasU6XhRouowabc_smedium.jpg" alt="ქართული პოლიფონია">
+                <div class="card-content">
+                    <span class="card-tag">🌍 UNESCO</span>
+                    <h3>მსოფლიო მემკვიდრეობა</h3>
+                    <p>2001 წელს იუნესკომ ქართული პოლიფონიური სიმღერა, მათ შორის „ჩაკრულო“, კაცობრიობის არამატერიალური კულტურული მემკვიდრეობის შედევრად აღიარა.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="voyager" style="background: var(--cream); text-align: center;">
+        <h2 class="section-title">„ჩაკრულო“ კოსმოსში ახლა</h2>
+        
+        <div style="background: linear-gradient(135deg, var(--deep-blue), var(--dark)); color: white; max-width: 750px; margin: 0 auto 50px; padding: 35px 25px; border-radius: 20px; border: 2px solid var(--gold); box-shadow: 0 15px 35px rgba(0,0,0,0.2);">
+            <p style="font-size: 1.1rem; color: #ddd; margin-bottom: 10px;">🛸 ხომალდ „ვოიაჯერ 2“-ის მიმდინარე მანძილი დედამიწიდან:</p>
+            <div id="voyagerDistance" style="font-size: 2.3rem; font-weight: 800; color: var(--gold); letter-spacing: 1px; margin: 10px 0;">
+                20,854,320,100 კმ
+            </div>
+            <p style="font-size: 0.9rem; color: #aaa;">სიჩქარე: ~15.3 კმ/წმ — ქართული სიმღერა ვარსკვლავთშორის სივრცეში მიფრინავს</p>
+        </div>
+
+        <h3 style="font-size: 1.8rem; color: var(--deep-blue); margin-bottom: 25px;">უკვდავი ჩანაწერის ავტორები</h3>
+        <div class="cards-container" style="max-width: 850px; margin: 0 auto;">
+            <div class="card">
+                <div class="card-content">
+                    <span class="card-tag">🎤 პირველი ხმა (მთქმელი)</span>
+                    <h3>ილია ზაქაიძე</h3>
+                    <p>ქართული ხალხური სიმღერის უბადლო ოსტატი. სწორედ მისი ძლიერი და ემოციური ხმით იწყება „ჩაკრულოს“ ისტორიული ჩანაწერი.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <span class="card-tag">🎤 მეორე ხმა (მოძახილი)</span>
+                    <h3>როსტომ საგინაშვილი</h3>
+                    <p>ლეგენდარული მომღერალი, რომლის სუფთა, მაღალმა რეგისტრმა და ილია ზაქაიძესთან იდეალურმა შერწყმამ მსოფლიო გააოცა.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="lyrics" class="lyrics-section">
+        <h2 class="section-title">სიმღერის ტექსტი</h2>
+        <div class="lyrics-container" style="display: flex; gap: 30px; justify-content: center; flex-wrap: wrap; max-width: 900px; margin: 0 auto; text-align: left;">
+            <div class="lyrics-box" style="padding: 25px; border-radius: 12px; flex: 1; min-width: 280px;">
+                <h3 style="margin-bottom: 15px;">ქართული ორიგინალი</h3>
+                <p style="line-height: 1.8;">
+                    ხიდისთავი შევკრათ პირი,<br>
+                    ჩვენ გავტეხოთ, ხიდისთავი,<br>
+                    შევკრათ პირი, ჩვენ გავტეხოთ,<br>
+                    დავამარცხოთ მტერი ჩვენი!<br><br>
+                    რად გვინდა ჩვენ სიცოცხლეო,<br>
+                    თუკი მტერმა დაგვიმონა,<br>
+                    სჯობს სიკვდილი სახელოვნად,<br>
+                    ვიდრე მონად დარჩენაო!
+                </p>
+            </div>
+            <div class="lyrics-box" style="padding: 25px; border-radius: 12px; flex: 1; min-width: 280px;">
+                <h3 style="margin-bottom: 15px;">English Translation</h3>
+                <p style="line-height: 1.8;">
+                    Let us unite at Khidistavi,<br>
+                    Let us break through, at Khidistavi,<br>
+                    Let us unite, let us break through,<br>
+                    And defeat our enemy!<br><br>
+                    Why do we need this life,<br>
+                    If the enemy has enslaved us,<br>
+                    Better a glorious death,<br>
+                    Than remaining a slave!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="video-section" id="video">
+        <h2 class="section-title">მოუსმინეთ და უყურეთ შესრულებას</h2>
+        <div class="video-wrapper">
+            <video id="chakruloVideo" controls>
+                <source src="chakrulo.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    <section id="quiz" style="background-color: var(--cream); text-align: center;">
+        <h2 class="section-title">შეამოწმე შენი ცოდნა</h2>
+        <div id="quizContainer" style="max-width: 700px; margin: 0 auto; background: white; padding: 35px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border-top: 6px solid var(--primary-red);">
+            <h3 id="questionText" style="color: var(--deep-blue); margin-bottom: 25px; font-size: 1.3rem;">კითხვა იტვირთება...</h3>
+            <div id="optionsBox" style="display: flex; flex-direction: column; gap: 12px;"></div>
+            <p id="quizFeedback" style="margin-top: 20px; font-weight: 800; font-size: 1.1rem;"></p>
+            <button id="nextBtn" style="display: none; margin: 20px auto 0; background: var(--deep-blue); color: white; border: none; padding: 12px 25px; border-radius: 25px; font-weight: 600; cursor: pointer;">შემდეგი კითხვა ➡️</button>
+        </div>
+    </section>
+
+    <div style="position: fixed; bottom: 25px; right: 25px; display: flex; flex-direction: column; gap: 12px; z-index: 9999;">
+        <button id="floatingPlayBtn" title="მუსიკის ჩართვა/პაუზა" style="width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(45deg, var(--gold), #e76f51); color: white; border: 2px solid white; font-size: 1.3rem; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,0.3); transition: transform 0.2s;">
+            🎵
+        </button>
+        <button id="scrollTopBtn" title="ზემოთ ასვლა" style="width: 52px; height: 52px; border-radius: 50%; background: var(--deep-blue); color: var(--gold); border: 2px solid var(--gold); font-size: 1.3rem; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,0.3); transition: transform 0.2s;">
+            ⬆️
+        </button>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">🎵 ჩაკ<span>რულო</span></div>
+            <div class="footer-links">
+                <a href="#home">მთავარი</a>
+                <a href="#facts">ფაქტები</a>
+                <a href="#voyager">Voyager/მგზავრი</a>
+                <a href="#lyrics">ტექსტი</a>
+                <a href="#video">ვიდეო</a>
+                <a href="#quiz">Quiz/ვიქტორინა</a>
+            </div>
+        </div>
+        <p class="copyright">© 2026 ჩაკრულო — ქართული კულტურის პოპულარიზაციისთვის. ყველა უფლება დაცულია. (თითქმის ყველა უფლება დაცულია.) (კაი, არც ერთი უფლებ არაა დაცული, მაგრამ მაინც პატივი ეცით ავტორებს!)</p>
+    </footer>
+
+    <script>
+        const playPauseBtn = document.getElementById('playPauseBtn');
+        const audio = document.getElementById('chakruloAudio');
+        const video = document.getElementById('chakruloVideo');
+        const btnIcon = document.getElementById('btnIcon');
+        const btnText = document.getElementById('btnText');
+        const audioBox = document.getElementById('audioBox');
+
+        function pauseBackgroundAudio() {
+            if (!audio.paused) {
+                audio.pause();
+                btnIcon.textContent = '▶️';
+                btnText.textContent = 'ჩაკრულოს მოსმენა';
+                audioBox.classList.remove('playing');
+            }
+        }
+
+        playPauseBtn.addEventListener('click', () => {
+            if (audio.paused) {
+                if (!video.paused) {
+                    video.pause();
+                }
+                audio.play().then(() => {
+                    btnIcon.textContent = '⏸️';
+                    btnText.textContent = 'გამორთვა (პაუზა)';
+                    audioBox.classList.add('playing');
+                }).catch(error => {
+                    alert("აუდიოს ჩასართავად დარწმუნდით, რომ ფაილი 'chakrulo.mp3' იმავე საქაღალდეშია.");
+                });
+            }
+    else {
+     pauseBackgroundAudio();
+                }
+        });
+video.addEventListener('play', () => {
+pauseBackgroundAudio();
+});
+let distance = 20854320100;
+const distanceEl = document.getElementById('voyagerDistance');
+setInterval(() => {
+distance += 1.53;
+distanceEl.textContent = Math.floor(distance).toLocaleString('en-US') + ' კმ';
+}, 100);
+const quizData = [
+{
+question: "1. რომელ წელს გაიგზავნა „ჩაკრულო“ კოსმოსში ხომალდ „ვოიაჯერ 2“-ით?",
+options: ["1969 წელს", "1977 წელს", "1985 წელს", "2001 წელს"],
+correct: 1
+},
+{
+question: "2. საქართველოს რომელი კუთხიდან წარმოიშვა „ჩაკრულო“?",
+options: ["გურია", "სვანეთი", "კახეთი", "იმერეთი"],
+correct: 2
+},
+{
+question: "3. ვინ ასრულებს „ჩაკრულოს“ იმ ლეგენდარულ ჩანაწერს, რომელიც კოსმოსში გაუშვეს?",
+options: ["ჰამლეტ გონაშვილი", "ილია ზაქაიძე და როსტომ საგინაშვილი", "ანსამბლი რუსთავი", "ჯანსუღ კახიძე"],
+correct: 1
+},
+{
+question: "4. რა ერქვა ფირფიტას, რომელზეც „ჩაკრულო“ ჩაწერეს და კოსმოსში გაგზავნეს?",
+options: ["ვერცხლის დისკი", "ოქროს ფირფიტა (Golden Record)", "კოსმოსური კასეტა", "პლატინის ფირფიტა"],
+correct: 1
+},
+{
+question: "5. რომელ წელს აღიარა UNESCO-მ ქართული პოლიფონია მსოფლიო მემკვიდრეობის შედევრად?",
+options: ["1991 წელს", "1995 წელს", "2001 წელს", "2010 წელს"],
+correct: 2
+},
+{
+question: "6. რას ეძღვნება „ჩაკრულოს“ ტექსტის მთავარი შინაარსი?",
+options: ["სიყვარულსა და ბუნებას", "თავისუფლებისთვის ბრძოლასა და გამბედაობას", "რთველსა და მოსავალს", "მგზავრობას"],
+correct: 1
+},
+{
+question: "7. რომელი ადგილია ნახსენები „ჩაკრულოს“ პირველივე სტრიქონში?",
+options: ["ალავერდი", "ხიდისთავი", "თელავი", "გრემი"],
+correct: 1
+},
+{
+question: "8. სულ რამდენი მუსიკალური შედევრი შეარჩია NASA-მ კოსმოსში გასაგზავნად?",
+options: ["10", "27", "50", "100"],
+correct: 1
+},
+{
+question: "9. ჟანრობრივად როგორი სიმღერაა „ჩაკრულო“?",
+options: ["საბავშვო", "საგმირო-სუფრული", "საგალობელი", "საცეკვაო"],
+correct: 1
+},
+{
+question: "10. რომელი ხმა იყო ილია ზაქაიძე კოსმოსში გაგზავნილ ჩანაწერში?",
+options: ["ბანი", "პირველი ხმა (მთქმელი)", "მეორე ხმა (მოძახილი)", "დირიჟორი"],
+correct: 1
+}
+];
+let currentQ = 0;
+let score = 0;
+const questionText = document.getElementById('questionText');
+const optionsBox = document.getElementById('optionsBox');
+const quizFeedback = document.getElementById('quizFeedback');
+const nextBtn = document.getElementById('nextBtn');
+function loadQuestion() {
+quizFeedback.textContent = "";
+nextBtn.style.display = "none";
+optionsBox.innerHTML = "";
+const q = quizData[currentQ];
+questionText.textContent = q.question;
+q.options.forEach((opt, index) => {
+const btn = document.createElement('button');
+btn.textContent = opt;
+btn.style.cssText = "padding: 14px; border: 2px solid #eee; border-radius: 12px; background: var(--cream); font-size: 1rem; font-weight: 600; cursor: pointer; transition: 0.2s; color: var(--dark);";
+btn.onmouseover = () => btn.style.borderColor = "var(--gold)";
+btn.onmouseout = () => btn.style.borderColor = "#eee";
+btn.onclick = () => checkAnswer(index, btn);
+optionsBox.appendChild(btn);
+});
+}
+function checkAnswer(selected, btn) {
+const buttons = optionsBox.querySelectorAll('button');
+buttons.forEach(b => b.disabled = true);
+if (selected === quizData[currentQ].correct) {
+btn.style.background = "#2a9d8f";
+btn.style.color = "white";
+quizFeedback.textContent = "✅ სწორია!";
+quizFeedback.style.color = "#2a9d8f";
+score++;
+} else {
+btn.style.background = "#c81d25";
+btn.style.color = "white";
+buttons[quizData[currentQ].correct].style.background = "#2a9d8f";
+buttons[quizData[currentQ].correct].style.color = "white";
+quizFeedback.textContent = "❌ არასწორია!";
+quizFeedback.style.color = "#c81d25";
+}
+nextBtn.style.display = "inline-block";
+}
+        nextBtn.onclick = () => {
+            currentQ++;
+            if (currentQ < quizData.length) {
+                loadQuestion();
+            } else {
+                questionText.textContent = `🎉 ქვიზი დასრულდა! შენ დააგროვე ${score} / ${quizData.length} ქულა.`;
+                optionsBox.innerHTML = "";
+                if (score >= 8) {
+                    quizFeedback.textContent = "🏆 ბრავო! შენ ნამდვილად ექსპერტი ხარ!";
+                } else if (score >= 5) {
+                    quizFeedback.textContent = "👏 კარგი შედეგია! ბევრი რამ გცოდნია.";
+                } else {
+                    quizFeedback.textContent = "📚 გადაიკითხე ფაქტები ზემოთ და სცადე კიდევ ერთხელ!";
+                }
+
+                const shareBtn = document.createElement('button');
+                shareBtn.textContent = "📤 შედეგის გაზიარება მეგობრისთვის";
+                shareBtn.style.cssText = "display: block; margin: 15px auto 0; background: linear-gradient(45deg, var(--gold), #e76f51); color: white; border: none; padding: 12px 25px; border-radius: 25px; font-weight: 800; cursor: pointer; font-size: 1rem; box-shadow: 0 5px 15px rgba(244, 162, 97, 0.4);";
+                
+                shareBtn.onclick = () => {
+                    const shareText = `🎵 მე „ჩაკრულოს“ ქვიზში ${score}/${quizData.length} ქულა დავაგროვე! შეამოწმე შენი ცოდნაც: ${window.location.href}`;
+                    navigator.clipboard.writeText(shareText).then(() => {
+                        shareBtn.textContent = "✅ დაკოპირდა! ჩააგდე მეგობართან ჩატში";
+                        shareBtn.style.background = "#2a9d8f";
+                    });
+                };
+
+                optionsBox.appendChild(shareBtn);
+
+                nextBtn.textContent = "თავიდან დაწყება 🔄";
+                nextBtn.onclick = () => { currentQ = 0; score = 0; nextBtn.textContent = "შემდეგი კითხვა ➡️"; loadQuestion(); };
+            }
+        };
+
+        loadQuestion();
+
+        const floatingPlayBtn = document.getElementById('floatingPlayBtn');
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+        floatingPlayBtn.addEventListener('click', () => {
+            playPauseBtn.click();
+        });
+
+        audio.addEventListener('play', () => { floatingPlayBtn.textContent = '⏸️'; });
+        audio.addEventListener('pause', () => { floatingPlayBtn.textContent = '🎵'; });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
